@@ -1,0 +1,7 @@
+Bubbagen is released in two versions: an `OpenRC` version and a `systemd` version. While the systemd version will normally have a 0.0.5 higher version number this does not make it the better or newer version. Both versions are released at the same time and contain the same software and software versions. The only difference is the init system used.
+
+There is in fact one downside to using the systemd version and that is that the web frontend can currently not display messages from the systemd journal, including system messages. Which you may not care about because you never look at the logs or you are used to reading them from the command prompt while applying your own custom filters.
+
+The other main difference is how the network is managed. The `OpenRC` version uses Gentoo's `netifrc` which is my personal favorite but will not run with systemd. Therefore, the `systemd` version uses `Gnome NetworkManager` as an alternative. Which again you may not care about if you do not require any other network functionality than is offered by the web frontend.
+
+In effect the version you choose is mostly about personal preference. However, if you really only use the web frontend to manage the system my suggestion is that you stick with the `OpenRC` version.
