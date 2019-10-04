@@ -14,7 +14,7 @@ Please feel free to modify existing content, or to add new pages of your own!
 
 * Customize your installation
     * [[Removing packages]]
-    * [USE flags](/gordonb3/bubba-overlay/wiki/USE-flags)
+    * Select package features with [USE flags](/gordonb3/bubba-overlay/wiki/USE-flags)
     
 ## The Small Print
 
