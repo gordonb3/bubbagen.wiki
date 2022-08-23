@@ -12,7 +12,7 @@ mail-client/bubba-roundcube
 mail-mta/postfix
 media-gfx/singapore
 media-sound/forked-daapd
-media-sound/logitechmediaserver-bin
+media-sound/logitechmediaserver
 net-dns/dnsmasq
 net-fs/davfs2
 net-fs/netatalk
