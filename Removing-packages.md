@@ -4,7 +4,7 @@ The safe method for deleting packages in Gentoo is by issuing the following comm
 ```
 emerge -av --depclean <package name> [<package name>] ...
 ```
-The response from that command will either prompt you to go ahead with the removal or inform you that some other package has a dependency on the package you want to remove. In the latter case you have the option to remove that package as well or see if you can remove the dependency (see the [[USE flags]] page for additional info).
+The response from that command will either prompt you to go ahead with the removal or inform you that some other package has a dependency on the package you want to remove. In the latter case you have the option to remove that package as well or see if you can remove the dependency (see the [USE flags](/gordonb3/bubba-overlay/wiki/USE-flags) page for additional info).
 
 There is also a special group of packages that are installed as part of a so-called `set` because they are controllable by the GUI. These packages are:
 ```
