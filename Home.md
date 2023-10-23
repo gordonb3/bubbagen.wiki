@@ -10,8 +10,6 @@ Please feel free to modify existing content, or to add new pages of your own!
 ## Instructions, Tips and Tricks
 * [[WiFi Access Point]]
 
-* [[Installing Tor in Bubbagen]]
-
 * Customize your installation
     * [[Removing packages]]
     * Select package features with [USE flags](/gordonb3/bubba-overlay/wiki/USE-flags)
