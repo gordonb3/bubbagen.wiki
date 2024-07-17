@@ -5,8 +5,6 @@ Please feel free to modify existing content, or to add new pages of your own!
 ## About
 * [[What is bubbagen?]]
 
-* [[How to choose your version?]]
-
 ## Instructions, Tips and Tricks
 * [[WiFi Access Point]]
 
